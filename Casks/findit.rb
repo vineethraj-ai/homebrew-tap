@@ -1,6 +1,6 @@
 cask "findit" do
-  version "2.0.0"
-  sha256 "99d82091c8f798c23489cf6a59e033ea84101f141de9f220555340c0882ab825"
+  version "3.1.0"
+  sha256 "1a24077df25d4e3551f26d485e2576868bbbc7a94cd78da5ab4b06da0cc5aa7f"
 
   url "https://seyon.xyz/downloads/Findit-#{version}.dmg"
   name "Findit"
@@ -25,3 +25,5 @@ cask "findit" do
     "~/Library/Preferences/app.findit.macos.plist",
   ]
 end
+
+# Findit build 932
