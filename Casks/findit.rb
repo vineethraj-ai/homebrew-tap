@@ -1,6 +1,6 @@
 cask "findit" do
-  version "3.1.1"
-  sha256 "ebf91a91a4b92cda62250db465e1dab511ba697f969306807d159a483c2aaeef"
+  version "3.2.0"
+  sha256 "d87c2fa606c7b6301d88dc34f91c9437a3523166a85a30e99924c060f115d68e"
 
   url "https://seyon.xyz/downloads/Findit-#{version}.dmg"
   name "Findit"
@@ -26,4 +26,4 @@ cask "findit" do
   ]
 end
 
-# Findit build 941
+# Findit build 944
