@@ -4,7 +4,7 @@ cask "findit" do
 
   url "https://seyon.xyz/downloads/Findit-#{version}.dmg"
   name "Findit"
-  desc "Local file search and launcher with previews"
+  desc "Local file and document content search with previews"
   homepage "https://seyon.xyz/"
 
   livecheck do
@@ -17,6 +17,8 @@ cask "findit" do
   depends_on macos: :ventura
 
   app "Findit.app"
+
+  uninstall quit: "app.findit.macos"
 
   zap trash: [
     "~/Library/Application Support/Findit",
